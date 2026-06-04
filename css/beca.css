@@ -1,0 +1,158 @@
+body{
+background-color: rgb(54, 14, 165);
+padding-bottom: 60px;
+}
+header{
+background-color: rgb(232, 236, 236);
+}
+nav{
+text-align: right;
+margin-right: 60px;
+margin-left: 60px;
+}
+ul{
+padding-top: 5px;
+padding-bottom: 5px;
+}
+li{
+display: inline;
+background-color: rgb(8, 173, 17);
+padding-top: 5px;
+padding-bottom: 5px;
+margin-left: 10px;
+}
+a{
+text-decoration: none;
+padding: 5px;
+}
+a:hover{
+background-color: rgb(223, 156, 55);
+color: rgb(204, 235, 95);
+}
+h1{
+float: left;
+padding: 40px 20px;
+}
+h2{
+text-align: center;
+padding: 80px 0px;
+color:rgb(25, 201, 9)
+}
+h3{
+text-align: center;
+padding: 0px px;
+color:rgb(18, 97, 216)
+}
+h4{
+text-align;
+padding: px 0px;
+color:rgb(2, 10, 22)
+}
+main{
+background-color: rgba(252, 251, 251, 0.75);
+width: 90%;
+margin-left: auto;
+margin-right: auto;
+padding-bottom: 20px;
+}
+p{
+	text-align: justify;
+}
+video{
+width: 90%;
+margin-left: 55px;
+}
+footer{
+background-color: rgb(28, 172, 52);
+margin-top: 40px;
+margin-bottom: -60px;
+padding-top: 60px;
+padding-bottom: 60px;
+}
+footer p{
+text-align: center;
+}
+ .limpiar{
+clear: both;
+}
+.columnas{
+width: 40%;
+float: flot;
+margin-left: 60px;
+margin-right: 40px;
+}
+ .normal{
+margin: 40px 60px;
+}
+ .logo{
+float: left;
+width: 100px;
+padding: 40px 20px;
+}
+.tarjeta{
+    width: 900px;
+    background: white;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+}
+
+.tarjeta h3{
+    text-align: center;
+    color: #d91435;
+    font-size: 40px;
+}
+
+.foto{
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid rgb(28, 12, 170);
+    display: block;
+    margin: auto;
+}
+
+.tarjeta h4{
+    color: rgb(42, 177, 231);
+    font-size: 35px;
+}
+.tarjeta p{
+    font-size: 22px;
+}
+.foto{
+	image-orientation:
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+ .imagen{
+width: 12%;
+margin-left: 550px;
+}
+.menu{
+    background: blue;
+    padding: 20px;
+}
+
+.menu a{
+    background: limegreen;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    margin: 5px;
+    display: inline-block;
+}
+.redes a{
+
+background: blue;
+color: white;
+padding: 10px 20px;
+text-decoration: none;
+margin: 10px;
+border-radius: 10px;
+display: inline-block;
+
+}
